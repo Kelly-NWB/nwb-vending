@@ -9,11 +9,8 @@
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
-    "run_worker_first": true
+    "run_worker_first": false
   },
-  "compatibility_flags": [
-    "nodejs_compat"
-  ],
   "vars": {
     "PAY_TO": "0x53799D42E72E3d41625006d310A55EC486DA5213",
     "NETWORK": "base",

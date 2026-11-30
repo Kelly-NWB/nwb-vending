@@ -33,6 +33,8 @@ KELLY-SPEAK-WALLET.txt
 # CI and tooling (not served)
 .github/
 node_modules/
+# Worker source stays in git for wrangler. Do not serve it as a static file.
+worker/
 wrangler.jsonc
 package.json
 package-lock.json
@@ -40,3 +42,10 @@ assets/gallery/build_thumbs.py
 
 # Unused large audio (bio page uses bionwb.wav only)
 assets/bio read by nwb.wav
+
+# Internal ops notes and paid packs (also gitignored)
+PUSH28-AGENT.md
+X402-SETUP.txt
+X402-SIGNAL-ENHANCEMENT.txt
+scripts/
+2nd-pages/materials-factory/**/full/

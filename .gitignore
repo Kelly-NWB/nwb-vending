@@ -35,3 +35,20 @@ LOCAL-HANDOFF.txt
 
 # Worker deps
 node_modules/
+
+# Internal ops notes. Local copies stay on disk and stay untracked.
+# Pulling the commit that removes them deletes tracked copies. Back up first.
+/DEPLOY-GATE.md
+/START-HERE.txt
+/SITE-DEPLOY.txt
+/PUBLISH.txt
+/KELLY-SPEAK-WALLET.txt
+/PUSH28-AGENT.md
+/X402-SETUP.txt
+/X402-SIGNAL-ENHANCEMENT.txt
+
+# Internal scripts. Not used by wrangler deploy or GitHub Pages.
+/scripts/
+
+# Materials Factory paid full packs. Not published from this public repo.
+2nd-pages/materials-factory/**/full/

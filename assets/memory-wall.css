@@ -1,0 +1,28 @@
+/* NWB Vending: Memory Wall. Loads after landing.css and theme-light.css. */
+.mw-wide { max-width: 1000px; }
+.mw-intro { margin: 0 auto 1.6rem; max-width: 36rem; text-align: center; font-size: 0.92rem; color: #8a8580; line-height: 1.6; }
+.mw-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.mw-card { display: flex; flex-direction: column; text-decoration: none; border-radius: 8px; border: 1px solid rgba(255, 255, 255, 0.1); background: #0c0c12; overflow: hidden; transition: border-color 0.2s, transform 0.2s; }
+.mw-card:hover { border-color: rgba(201, 166, 107, 0.55); transform: translateY(-2px); }
+.mw-thumb { position: relative; aspect-ratio: 16 / 10; background: #08080a; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+.mw-thumb img { position: absolute; inset: 0.5rem; width: calc(100% - 1rem); height: calc(100% - 1rem); object-fit: contain; }
+.mw-body { padding: 1rem 1.1rem 1.15rem; flex: 1; }
+.mw-tag { display: block; margin-bottom: 0.35rem; font-size: 0.62rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #5eb3ff; }
+.mw-card.green .mw-tag { color: #4ade80; }
+.mw-card.gold .mw-tag { color: #e8c97a; }
+.mw-card h2 { margin: 0 0 0.35rem; font-family: "Cormorant Garamond", serif; font-size: 1.3rem; font-weight: 700; color: #f5f0e8; line-height: 1.2; }
+.mw-card p { margin: 0; font-size: 0.85rem; line-height: 1.55; color: #8a8580; }
+.mw-note { margin: 1.4rem 0 0; text-align: center; font-size: 0.8rem; font-style: italic; color: #6b6560; }
+.mw-footer { margin: 1.5rem 0 0; padding: 0 0 2rem; text-align: center; font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: #4a4845; }
+.mw-footer a { color: inherit; text-decoration: none; }
+.mw-footer a:hover { color: #e8c97a; }
+@media (max-width: 860px) { .mw-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .mw-grid { grid-template-columns: 1fr; } }
+html[data-theme="light"] .mw-card { background: var(--l-surface); border-color: var(--l-border); }
+html[data-theme="light"] .mw-thumb { background: #1a1a22; }
+html[data-theme="light"] .mw-card h2 { color: var(--l-ink); }
+html[data-theme="light"] .mw-card p, html[data-theme="light"] .mw-intro, html[data-theme="light"] .mw-note { color: var(--l-ink-muted); }
+html[data-theme="light"] .mw-footer { color: var(--l-ink-muted); }
+html[data-theme="light"] .mw-tag { color: #1e5a9e; }
+html[data-theme="light"] .mw-card.green .mw-tag { color: #15803d; }
+html[data-theme="light"] .mw-card.gold .mw-tag { color: var(--l-gold); }

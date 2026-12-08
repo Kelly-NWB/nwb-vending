@@ -431,3 +431,10 @@ html[data-theme="light"] .v4-process,
 html[data-theme="light"] .v4-close p,
 html[data-theme="light"] .v4-close .v4-link { color: var(--l-ink-body); }
 html[data-theme="light"] .v4-process { border-top-color: var(--l-border); }
+
+/* Nav: keep all six links on one row on desktop (added Dec 7, 2026) */
+@media (min-width: 1041px) {
+  .site-nav-inner { max-width: 1240px; }
+  .site-nav-links { flex-wrap: nowrap; }
+  .site-nav-links a { white-space: nowrap; }
+}

@@ -51,6 +51,27 @@
   </header>
 
   <main class="v4-main">
+    <section class="v4-watch" aria-labelledby="v4-watch-title">
+      <h2 id="v4-watch-title">A bot made this. It's about bots.</h2>
+      <p class="v4-watch-line">70 seconds on what a small team of Grok Bots does for a local business. We were very objective.</p>
+      <div class="v4-video">
+        <video id="nwb-demo-video" controls playsinline preload="none" poster="assets/video/nwb-demo-poster-16x9.webp" aria-label="NWB Vending demo video, 70 seconds, captions on screen">
+          <source data-src="assets/video/nwb-demo-vertical-9x16.mp4" type="video/mp4" media="(max-width: 720px)">
+          <source data-src="assets/video/nwb-demo-70s-16x9.mp4" type="video/mp4">
+        </video>
+        <button type="button" class="v4-video-poster" aria-label="Play the NWB Vending demo video">
+          <picture>
+            <source srcset="assets/video/nwb-demo-poster-9x16.webp" type="image/webp" media="(max-width: 720px)">
+            <source srcset="assets/video/nwb-demo-poster-16x9.webp" type="image/webp">
+            <img src="assets/video/nwb-demo-poster-16x9.webp" alt="A quiet small-town main street at sunrise with the title A Tuesday at a local business" width="1920" height="1080">
+          </picture>
+          <span class="v4-video-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="34" height="34"><path fill="currentColor" d="M8 5.5v13l10.5-6.5z"/></svg></span>
+          <span class="v4-video-time" aria-hidden="true">1:10</span>
+        </button>
+      </div>
+      <noscript><p class="v4-watch-note"><a href="assets/video/nwb-demo-70s-16x9.mp4">Open the video file (16x9)</a> | <a href="assets/video/nwb-demo-vertical-9x16.mp4">Open the vertical cut (phones)</a></p></noscript>
+    </section>
+
     <section class="v4-three" aria-label="What a Grok Bot does">
       <article><h2>Missed calls, texted back fast.</h2><p>Voicemails become drafted texts.</p></article>
       <article><h2>Quotes that stay warm.</h2><p>Every open quote gets a follow-up.</p></article>
@@ -72,5 +93,45 @@
       <span class="gb-disclaimer">Kuna, Idaho, serving the Treasure Valley. NWB Vending is an independent company, not affiliated with or endorsed by xAI or X.</span>
     </footer>
   </main>
+  <script>
+  (function () {
+    // The click-to-play poster keeps the page from downloading any video until someone presses play.
+    // While the poster is showing, a resize can swap in the right cut for this screen with no download.
+    var phone = window.matchMedia("(max-width: 720px)");
+    var video = document.getElementById("nwb-demo-video");
+    var frame = document.querySelector(".v4-video");
+    var poster = document.querySelector(".v4-video-poster");
+    if (!video) return;
+    function showPoster() { frame.classList.remove("is-playing"); }
+    function matchCut() {
+      var wantVertical = phone.matches;
+      var current = ""; var sources = Array.prototype.filter.call(video.children, function (el) { return el.tagName === "SOURCE"; });
+      Array.prototype.forEach.call(sources, function (src) {
+        var isVertical = src.getAttribute("data-src").indexOf("vertical") !== -1;
+        if (wantVertical === isVertical) {
+          if (src.getAttribute("src") !== src.getAttribute("data-src")) src.setAttribute("src", src.getAttribute("data-src"));
+        } else if (src.hasAttribute("src")) {
+          src.removeAttribute("src");
+        }
+        if (src.hasAttribute("src")) current = src.getAttribute("src");
+      });
+      frame.classList.toggle("is-vertical", wantVertical);
+      return current;
+    }
+    function playingNow() { return !video.paused && !video.ended; }
+    matchCut();
+    if (phone.addEventListener) phone.addEventListener("change", function () {
+      if (playingNow() || video.currentTime > 0) return;
+      matchCut();
+    });
+    if (poster) poster.addEventListener("click", function () {
+      matchCut();
+      frame.classList.add("is-playing");
+      video.load();
+      var p = video.play();
+      if (p && p.catch) p.catch(showPoster);
+    });
+  })();
+  </script>
 </body>
 </html>

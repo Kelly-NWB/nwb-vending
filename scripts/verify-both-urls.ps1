@@ -1,4 +1,4 @@
-# After every push28: both URLs must match. Agent runs this — not Kelly.
+# After every push28: both URLs must match. Agent runs this, not Kelly.
 param(
   [string]$Path = "/2nd-pages/america-250/",
   [string]$MustContain = ""
@@ -36,7 +36,7 @@ FAIL: NWB-Vending.com is STALE (preview has change, .com does not).
 git push updated GitHub Pages only. Run Cloudflare deploy:
   cd D:\GrokBuild\nwb-vending
   npx.cmd wrangler deploy
-Or set GitHub secrets CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID (see SITE-DEPLOY.txt).
+Or set GitHub secrets CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID.
 "@
     exit 1
   }

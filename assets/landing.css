@@ -1280,7 +1280,7 @@ body.gallery-page .landing-top .landing-tag {
   cursor: pointer;
 }
 
-/* Keep'n It Local — tabbed link-forward gallery */
+/* Keep'n It Local: tabbed link-forward gallery */
 .kil-page-tabs,
 .kil-legends-tabs {
   display: flex;

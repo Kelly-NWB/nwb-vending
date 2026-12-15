@@ -1,4 +1,4 @@
-NWB-Vending.com — quick publish (GitHub Pages)
+NWB-Vending.com - quick publish (GitHub Pages)
 
 *** DEPLOY GATE: Only Kelly_NWB runs git push / go-live. Agents stage; Kelly approves. ***
     See: D:\GrokBuild\nwb\Org Structure\DEPLOY-GATE.md
@@ -24,7 +24,7 @@ GITHUB STEPS (first time)
        git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
        git push -u origin main
   3. On GitHub: repo Settings → Pages → Source: Deploy from branch → main → / (root) → Save
-  4. Wait 1–2 minutes. Site URL: https://YOUR_USERNAME.github.io/YOUR_REPO/
+  4. Wait 1 to 2 minutes. Site URL: https://YOUR_USERNAME.github.io/YOUR_REPO/
 
 CUSTOM DOMAIN (NWB-Vending.com)
   1. In repo Settings → Pages → Custom domain → enter NWB-Vending.com
@@ -32,7 +32,7 @@ CUSTOM DOMAIN (NWB-Vending.com)
   3. GitHub will add a CNAME file to the repo when you save the domain
 
 BUTTONS ON HOME
-  All card and hero links go to 2nd-pages/*/index.html — stubs are live-safe until you flesh them out.
+  All card and hero links go to 2nd-pages/*/index.html. Stubs are live-safe until you flesh them out.
 
 CONTACT
   Footer + Let's Talk: NWBvending@gmail.com

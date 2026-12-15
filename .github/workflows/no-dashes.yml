@@ -1,0 +1,21 @@
+name: No em or en dashes
+
+on:
+  pull_request:
+
+jobs:
+  no-dashes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scan site text files for em and en dashes
+        run: |
+          hits=$(git ls-files -- '*.html' '*.css' '*.js' '*.txt' '*.xml' '*.json' \
+            | grep -v -e '^sandbox/' -e '^2nd-pages/materials-factory/' \
+            | xargs -d '\n' grep -nHP '[\x{2013}\x{2014}]' || true)
+          if [ -n "$hits" ]; then
+            echo "$hits"
+            echo "Found em or en dashes. Replace each one with a comma, colon, period, 'to', or a plain hyphen."
+            exit 1
+          fi
+          echo "No em or en dashes found."

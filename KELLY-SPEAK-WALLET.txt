@@ -1,5 +1,5 @@
 ╔══════════════════════════════════════╗
-║  KELLY-SPEAK — WALLET CARD (crew)    ║
+║  KELLY-SPEAK - WALLET CARD (crew)    ║
 ║  Kelly_NWB · screen = truth          ║
 ╚══════════════════════════════════════╝
 
@@ -15,15 +15,15 @@ ARROWS WIN
 "THE OTHER LEFT"
   1. flip that axis once
   2. sprite wrong? check face vs movement
-  3. still wrong? ascii A/B — don't lecture
+  3. still wrong? ascii A/B, don't lecture
 
 KELLY SAYS → DO
-  hair / bump     tiny nudge (4–16px · 1 tile)
+  hair / bump     tiny nudge (4 to 16px · 1 tile)
   quick hitter    short · skimmable · today
-  pretty close    polish feel — don't restart
+  pretty close    polish feel, don't restart
   too hard        lower friction
-  no new code     talk only — zero repo changes
-  one more try    new approach — last one missed FEEL
+  no new code     talk only, zero repo changes
+  one more try    new approach, last one missed FEEL
   don't care X    X out of scope THIS pass
 
 NAMES

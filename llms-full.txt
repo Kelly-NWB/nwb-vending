@@ -6,6 +6,32 @@
 
 Source: https://nwb-vending.com/
 
+### Countertop QR Pages for Local Businesses
+One scan on your front counter for hours, bookings, calls, directions, and Google reviews. No software to learn.
+Serving Boise, Kuna, and the Treasure Valley.
+### More Google reviews, zero chasing.
+Customers scan at checkout and leave a review in ten seconds before they hit the parking lot.
+### Pays for itself fast.
+Just one or two new customers who find you from Google reviews covers the entire year.
+### Zero dashboard to learn.
+No logins, no apps to manage. Hours or links change? Text us and we update it for you.
+### NWB Counter Pages
+- Solo Pro: $49 setup + $99/yr. 1 Counter Page, 1 glossy 4x6 QR card + stand, up to 2 core info updates/yr for hours, phone, and links.
+- Single Location (Most Popular): $99 setup + $249/yr. 1 Counter Page, 2 glossy 4x6 QR cards + stands, up to 4 core info updates/yr, featured listing on the upcoming NWB Treasure Valley Spotlight.
+- Multi-Provider / Multi-Desk: $149 setup + $499/yr. Main page + up to 5 provider/desk pages, cards + stands for every counter, up to 12 core info updates/yr, featured Spotlight listing.
+Want a custom-shaped countertop QR card built around your trade? Custom designs are available as a standalone project.
+Live examples: Country Cuts Barber & Salon, McNabb's Tattoo & Piercing, Greenbelt Community Church.
+The Treasure Valley Local Business Spotlight, a searchable local customer finder, is launching soon as our first local businesses come onboard.
+Contact: Let's Talk, nwbvending@gmail.com, (208) 740-1271.
+#### Treasure Valley Vet Finder
+Free directory of veteran-owned businesses across the Treasure Valley.
+https://nwb-vet-finder.apps.grok.bot
+30 years fixing tech for teams. Now building practical tools for local businesses across Boise, Kuna, and the Treasure Valley.
+
+## Grok Bots
+
+Source: https://nwb-vending.com/2nd-pages/grok-bots/
+
 ### A bot made this. It's about bots.
 70 seconds on what a small team of Grok Bots does for a local business. We were very objective.
 Want the tour of what we've built? 55 seconds, on the wall.
@@ -15,21 +41,8 @@ Voicemails become drafted texts.
 Every open quote gets a follow-up.
 ### Inbox under control.
 Replies drafted. You approve.
-### Treasure Valley Tools & Counter Pages
-Local tools NWB Vending builds for Treasure Valley businesses and residents. Free directories for neighbors, and Counter Pages for the front desk.
-#### Treasure Valley Vet Finder
-A free local directory built by NWB Vending. Treasure Valley residents can find and compare veteran-owned businesses quickly.
-https://nwb-vet-finder.apps.grok.bot
-#### NWB Counter Pages for Local Businesses
-A glossy 4x6 QR counter card plus a custom mobile page at nwb-vending.com/go/your-business. It turns any front desk or checkout counter into instant Google reviews, bookings, calls, and directions, with zero software dashboards to learn.
-Built for dentists, vets, clinics, mechanics, restaurants, salons, offices, and independent pros.
-- Solo Pro: $49 setup + $99/yr. 1 Counter Page, 1 glossy 4x6 QR card + stand, up to 2 core info updates/yr for hours, phone, and links.
-- Single Location (Most Popular): $99 setup + $249/yr. 1 Counter Page, 2 glossy 4x6 QR cards + stands, up to 4 core info updates/yr, featured listing on the upcoming NWB Treasure Valley Spotlight.
-- Multi-Provider / Multi-Desk: $149 setup + $499/yr. Main page + up to 5 provider/desk pages, cards + stands for every counter, up to 12 core info updates/yr, featured Spotlight listing.
-The Treasure Valley Local Business Spotlight, a searchable local customer finder, is launching soon as our first local businesses come onboard.
-Contact: Let's Talk, nwbvending@gmail.com, (208) 740-1271.
 Free 30-minute look. It drafts, you approve. We keep it going.
-30 years leading tech support teams. Now building Grok Bots here in Kuna.
+30 years leading tech support teams. Now building Grok Bots for local businesses across Boise, Kuna, and the Treasure Valley.
 
 ## Solve For X
 
@@ -311,7 +324,7 @@ Been here 30 years or 30 minutes. Your business story told the right way. Honest
 Patriotic July 4 flyers for Kuna businesses. Hometown proud. Still looks like your shop.
 ### Keep'n It Local
 Tap a thumbnail. Full work opens. Kuna stores, Kuna Legends, and what is possible for your shop.
-Looking for the Grok Bots? They are back on the home page.
+Looking for the Grok Bots? They now have their own page.
 
 ## NWB Vending
 

@@ -286,7 +286,7 @@ html[data-theme="light"] .v4-hero .site-nav-links a[aria-current="page"] { color
 }
 .v4-hero h1 {
   margin: 0;
-  max-width: 17ch;
+  max-width: 18ch;
   text-wrap: balance;
   font-family: "Cormorant Garamond", serif;
   font-size: clamp(2.85rem, 7.6vw, 5.25rem);
@@ -298,6 +298,7 @@ html[data-theme="light"] .v4-hero .site-nav-links a[aria-current="page"] { color
 }
 .v4-sub {
   margin: 1.15rem 0 0;
+  max-width: 34rem;
   font-size: clamp(1.05rem, 2.1vw, 1.38rem);
   font-weight: 500;
   color: #f0d998;
@@ -348,9 +349,10 @@ html[data-theme="light"] .v4-hero .site-nav-links a[aria-current="page"] { color
 }
 .v4-where {
   margin: 0;
+  max-width: 28rem;
   font-size: 0.68rem;
   font-weight: 600;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: rgba(245,240,232,0.72);
 }
@@ -405,7 +407,7 @@ html[data-theme="light"] .v4-hero .site-nav-links a[aria-current="page"] { color
 }
 .v4-close p {
   margin: 1.15rem 0 0;
-  max-width: 26rem;
+  max-width: 32rem;
   font-size: 1.12rem;
   line-height: 1.55;
   color: #c9c4bc;
@@ -692,6 +694,7 @@ html[data-theme="light"] .v4-watch-tour a:hover, html[data-theme="light"] .v4-wa
   text-transform: uppercase;
   color: #e8c97a;
 }
+.v4-tv-tier h3,
 .v4-tv-tier h4 {
   margin: 0 0 0.35rem;
   font-family: "Cormorant Garamond", serif;
@@ -769,6 +772,7 @@ html[data-theme="light"] .v4-tv-price,
 html[data-theme="light"] .v4-tv-popular,
 html[data-theme="light"] .v4-tv-contact a { color: var(--l-gold); }
 html[data-theme="light"] .v4-tv h2,
+html[data-theme="light"] .v4-tv-tier h3,
 html[data-theme="light"] .v4-tv-tier h4 { color: var(--l-ink); }
 html[data-theme="light"] .v4-tv-lead,
 html[data-theme="light"] .v4-tv-tool p,
@@ -779,7 +783,9 @@ html[data-theme="light"] .v4-tv-contact { color: var(--l-ink-body); }
 html[data-theme="light"] .v4-tv-tool {
   background: linear-gradient(165deg, rgba(61,120,198,0.2) 0%, rgba(38,160,125,0.1) 42%, rgba(245,242,236,0.98) 100%), var(--l-surface);
 }
-html[data-theme="light"] .v4-tv-tool h3 { color: #1e5a9e; }
+html[data-theme="light"] .v4-tv-tool h2,
+html[data-theme="light"] .v4-tv-tool h3,
+html[data-theme="light"] .v4-community-compact .v4-tv-tool h2 { color: #1e5a9e; }
 html[data-theme="light"] .v4-tv-badge { color: #1e5a9e; }
 html[data-theme="light"] .v4-tv-counter h3 { color: var(--l-gold); }
 html[data-theme="light"] .v4-tv-tier {
@@ -802,4 +808,156 @@ html[data-theme="light"] .v4-tv-spot {
 @media (max-width: 720px) {
   .v4-tv-cta .v4-cta { width: 100%; max-width: 22rem; }
   .v4-tv-tool { padding: 1.35rem 1.1rem 1.25rem; }
+}
+
+/* Home page: Counter Pages front door (Dec 21, 2026) */
+.v4-tv { scroll-margin-top: 1.25rem; }
+.v4-tv-custom {
+  margin: 1.15rem auto 0;
+  max-width: 38rem;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: #c9c4bc;
+}
+.v4-examples {
+  margin: 2rem auto 0;
+  scroll-margin-top: 1.25rem;
+}
+.v4-examples h3 {
+  margin: 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(1.55rem, 3.4vw, 1.95rem);
+  line-height: 1.15;
+  color: #e8c97a;
+}
+.v4-examples-lead {
+  margin: 0.55rem auto 0;
+  max-width: 32rem;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: #c9c4bc;
+}
+.v4-examples-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.85rem;
+  margin: 1.15rem 0 0;
+}
+.v4-examples-row a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 4.4rem;
+  padding: 0.95rem 0.85rem;
+  border-radius: 8px;
+  border: 1px solid rgba(232, 201, 122, 0.35);
+  background: rgba(12, 12, 18, 0.72);
+  color: #f5f0e8;
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.35;
+  text-decoration: none;
+  text-align: center;
+}
+.v4-examples-row a:hover,
+.v4-examples-row a:focus-visible {
+  color: #e8c97a;
+  border-color: rgba(232, 201, 122, 0.7);
+}
+.v4-examples-row a:focus-visible {
+  outline: 3px solid #6ec0ff;
+  outline-offset: 3px;
+}
+
+.v4-community,
+.v4-more {
+  margin: clamp(2.6rem, 5vw, 3.4rem) auto 0;
+  padding-top: clamp(2.2rem, 4.5vw, 2.9rem);
+  border-top: 1px solid rgba(201, 166, 107, 0.32);
+  text-align: center;
+  scroll-margin-top: 1.25rem;
+}
+.v4-community h2,
+.v4-more h2 {
+  margin: 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(2rem, 4.2vw, 2.8rem);
+  line-height: 1.12;
+  color: #f5f0e8;
+}
+.v4-community-compact {
+  padding-top: clamp(1.6rem, 3.4vw, 2.2rem);
+}
+.v4-community-compact .v4-tv-tool {
+  margin-top: 0;
+  padding: 1.2rem 1.2rem 1.15rem;
+}
+.v4-community-compact .v4-tv-tool h2 {
+  margin: 0 0 0.45rem;
+  font-size: clamp(1.45rem, 3.2vw, 1.85rem);
+  color: #8ec5ff;
+}
+.v4-tv-tool h2 {
+  margin: 0 0 0.55rem;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(1.55rem, 3.4vw, 1.95rem);
+  line-height: 1.15;
+  color: #8ec5ff;
+}
+.v4-more-lead {
+  margin: 0.85rem auto 0;
+  max-width: 36rem;
+  font-size: 1.02rem;
+  line-height: 1.55;
+  color: #c9c4bc;
+}
+.v4-more-links {
+  margin: 1rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.45rem 0.75rem;
+  font-size: 0.92rem;
+}
+.v4-more-links a {
+  color: #e8c97a;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(232, 201, 122, 0.45);
+}
+.v4-more-links a:hover { color: #f5e2a6; }
+.v4-more .v4-watch {
+  margin: 1.8rem auto 0;
+}
+.v4-more .v4-watch h3 {
+  margin: 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(1.45rem, 3.2vw, 1.85rem);
+  line-height: 1.2;
+  color: #f5f0e8;
+}
+
+html[data-theme="light"] .v4-tv-custom,
+html[data-theme="light"] .v4-examples-lead,
+html[data-theme="light"] .v4-more-lead { color: var(--l-ink-body); }
+html[data-theme="light"] .v4-examples h3,
+html[data-theme="light"] .v4-more-links a { color: var(--l-gold); }
+html[data-theme="light"] .v4-examples-row a {
+  background: var(--l-surface);
+  border-color: var(--l-border);
+  color: var(--l-ink);
+}
+html[data-theme="light"] .v4-examples-row a:hover,
+html[data-theme="light"] .v4-examples-row a:focus-visible { color: var(--l-gold); }
+html[data-theme="light"] .v4-community,
+html[data-theme="light"] .v4-more { border-top-color: var(--l-border); }
+html[data-theme="light"] .v4-community h2,
+html[data-theme="light"] .v4-more h2,
+html[data-theme="light"] .v4-more .v4-watch h3 { color: var(--l-ink); }
+
+@media (max-width: 860px) {
+  .v4-examples-row { grid-template-columns: 1fr; }
+}
+@media (max-width: 720px) {
+  .v4-hero h1 { max-width: 16ch; }
 }

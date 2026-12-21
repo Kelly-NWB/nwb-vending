@@ -210,6 +210,8 @@ html[data-theme="light"] .gb-pledge p { color: var(--l-ink-body); }
 html[data-theme="light"] .gb-price .amt { border-top-color: rgba(42, 40, 38, 0.1); }
 html[data-theme="light"] .kelly-ph { color: #6b4e18; background: rgba(138, 100, 32, 0.12); border-color: #8a6420; }
 html[data-theme="light"] .gb-footer, html[data-theme="light"] .gb-disclaimer { color: var(--l-ink-muted); }
+html[data-theme="light"] .v4-main .gb-footer,
+html[data-theme="light"] .v4-main .gb-disclaimer { color: #3f3b37; }
 html[data-theme="light"] .path-card { background: var(--l-surface); border-color: var(--l-border); }
 html[data-theme="light"] .path-card h2 { color: var(--l-ink); }
 html[data-theme="light"] .path-card p { color: var(--l-ink-muted); }
@@ -374,7 +376,7 @@ html[data-theme="light"] .v4-hero .site-nav-links a[aria-current="page"] { color
   font-family: "Cormorant Garamond", serif;
   font-size: clamp(1.7rem, 3.4vw, 2.15rem);
   line-height: 1.12;
-  min-height: 2.24em;
+  min-height: 3.36em;
   color: #f5f0e8;
 }
 .v4-three p { margin: 0.65rem 0 0; font-size: 1.02rem; line-height: 1.45; color: #c9c4bc; }
@@ -677,7 +679,7 @@ html[data-theme="light"] .v4-watch-tour a:hover, html[data-theme="light"] .v4-wa
 }
 .v4-tv-tier {
   position: relative;
-  padding: 1.25rem 1.15rem 1.2rem;
+  padding: 2.05rem 1.15rem 1.2rem;
   border-radius: 8px;
   border: 1px solid rgba(255, 255, 255, 0.1);
   background: #0c0c12;
@@ -687,8 +689,11 @@ html[data-theme="light"] .v4-watch-tour a:hover, html[data-theme="light"] .v4-wa
   background: rgba(201, 166, 107, 0.08);
 }
 .v4-tv-popular {
+  position: absolute;
+  top: 0.85rem;
+  left: 1.15rem;
   display: inline-block;
-  margin: 0 0 0.45rem;
+  margin: 0;
   font-size: 0.6rem;
   font-weight: 700;
   letter-spacing: 0.14em;

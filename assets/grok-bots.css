@@ -727,7 +727,7 @@ html[data-theme="light"] .v4-watch-tour a:hover, html[data-theme="light"] .v4-wa
   left: 0;
   color: #e8c97a;
 }
-.v4-tv-spot {
+.v4-tv-counter > p.v4-tv-spot {
   margin: 1.35rem auto 0;
   max-width: 38rem;
   padding: 0.95rem 1.1rem;

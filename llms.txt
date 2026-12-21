@@ -1,19 +1,20 @@
 # NWB Vending
 
-> NWB stands for New Way Business. "Vending" means vending solutions, not vending machines. NWB Vending sets up Grok Bots for small businesses in Kuna and the Treasure Valley, Idaho. Your bot drafts the work. You approve it.
+> NWB stands for New Way Business. "Vending" means vending solutions, not vending machines. NWB Vending builds Countertop QR Pages for local businesses across Boise, Kuna, and the Treasure Valley, Idaho. One scan for hours, bookings, calls, directions, and Google reviews.
 
 Phone: (208) 740-1271
 Email: nwbvending@gmail.com
 X: https://x.com/NWBVending
-Based in Kuna, Idaho, serving the Treasure Valley.
+Serving Boise, Kuna, and the Treasure Valley, Idaho.
 
 Free intro: a free 30-minute look. You name the one thing eating your time, and NWB says what it would use to fix it. Ask on the Let's Talk page.
 
 ## Services
 
-- [Grok Bots for small business](https://nwb-vending.com/): What NWB Vending builds and how it works
-- [Treasure Valley Tools and Counter Pages](https://nwb-vending.com/#treasure-valley): Free local tools and Counter Pages for Treasure Valley businesses and residents
+- [NWB Counter Pages](https://nwb-vending.com/): Countertop QR cards and mobile pages for local businesses
+- [Counter Pages pricing](https://nwb-vending.com/#pricing): Solo Pro, Single Location, and Multi-Provider plans
 - [Treasure Valley Vet Finder](https://nwb-vet-finder.apps.grok.bot): Free local directory of veteran-owned Treasure Valley businesses
+- [Grok Bots for small business](https://nwb-vending.com/2nd-pages/grok-bots/): Custom automation. Your bot drafts the work. You approve it.
 - [How it works](https://nwb-vending.com/2nd-pages/how-it-works/): How NWB Vending builds and runs Grok Bots for small businesses
 - [How to Start](https://nwb-vending.com/2nd-pages/how-to-start/): How to start a project with NWB Vending
 - [Solve For X](https://nwb-vending.com/2nd-pages/solve-for-x/): Practical tools and fixes for small business operations

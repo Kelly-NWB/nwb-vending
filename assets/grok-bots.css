@@ -557,3 +557,249 @@ html[data-theme="light"] .v4-watch-tour a:hover, html[data-theme="light"] .v4-wa
 @media (max-width: 720px) { .v4-watch-tour { max-width: 15rem; } }
 .bwg-tour { padding-top: 1.6rem; margin-bottom: clamp(2rem, 4vw, 2.8rem); scroll-margin-top: 1.5rem; }
 .bwg-tour .v4-video { max-width: 820px; }
+
+/* Home page: Treasure Valley Tools and Counter Pages (Dec 21, 2026) */
+.v4-tv {
+  margin: clamp(2.6rem, 5vw, 3.4rem) auto 0;
+  padding-top: clamp(2.2rem, 4.5vw, 2.9rem);
+  border-top: 1px solid rgba(201, 166, 107, 0.32);
+  text-align: center;
+  scroll-margin-top: 1.25rem;
+}
+.v4-tv-kicker {
+  margin: 0 0 0.45rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #e8c97a;
+}
+.v4-tv h2 {
+  margin: 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(2rem, 4.2vw, 2.8rem);
+  line-height: 1.12;
+  color: #f5f0e8;
+}
+.v4-tv-lead {
+  margin: 0.85rem auto 0;
+  max-width: 38rem;
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: #c9c4bc;
+}
+.v4-tv-tool {
+  display: block;
+  position: relative;
+  margin: 1.85rem auto 0;
+  max-width: 42rem;
+  padding: 1.55rem 1.4rem 1.45rem;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 8px;
+  background: var(--gb-down), var(--gb-base);
+}
+.v4-tv-tool::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 8px;
+  padding: 1px;
+  pointer-events: none;
+  background: var(--gb-frame);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+.v4-tv-tool:hover,
+.v4-tv-tool:focus-visible {
+  transform: translateY(-2px);
+}
+.v4-tv-tool:focus-visible {
+  outline: 3px solid #6ec0ff;
+  outline-offset: 3px;
+}
+.v4-tv-badge {
+  display: inline-block;
+  margin: 0 0 0.55rem;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #8ec5ff;
+}
+.v4-tv-tool h3,
+.v4-tv-counter h3 {
+  margin: 0 0 0.55rem;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(1.55rem, 3.4vw, 1.95rem);
+  line-height: 1.15;
+  color: #8ec5ff;
+}
+.v4-tv-tool p,
+.v4-tv-counter > p {
+  margin: 0 auto;
+  max-width: 36rem;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: #c9c4bc;
+}
+.v4-tv-open {
+  display: inline-block;
+  margin-top: 1.05rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #e8c97a;
+  border-bottom: 1px solid rgba(232, 201, 122, 0.55);
+  padding-bottom: 0.12rem;
+}
+.v4-tv-counter {
+  margin: 2.15rem auto 0;
+  max-width: 920px;
+}
+.v4-tv-counter h3 { color: #e8c97a; }
+.v4-tv-counter > p.v4-tv-who {
+  margin-top: 0.85rem;
+  font-size: 0.92rem;
+  color: #b8b2ac;
+}
+.v4-tv-prices {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.9rem;
+  margin: 1.55rem 0 0;
+  text-align: left;
+}
+.v4-tv-tier {
+  position: relative;
+  padding: 1.25rem 1.15rem 1.2rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #0c0c12;
+}
+.v4-tv-tier--popular {
+  border-color: rgba(232, 201, 122, 0.55);
+  background: rgba(201, 166, 107, 0.08);
+}
+.v4-tv-popular {
+  display: inline-block;
+  margin: 0 0 0.45rem;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #e8c97a;
+}
+.v4-tv-tier h4 {
+  margin: 0 0 0.35rem;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #f5f0e8;
+}
+.v4-tv-price {
+  margin: 0 0 0.75rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #e8c97a;
+}
+.v4-tv-tier ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.v4-tv-tier li {
+  position: relative;
+  padding-left: 0.85rem;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: #b0a8a0;
+}
+.v4-tv-tier li + li { margin-top: 0.35rem; }
+.v4-tv-tier li::before {
+  content: "·";
+  position: absolute;
+  left: 0;
+  color: #e8c97a;
+}
+.v4-tv-counter > p.v4-tv-spot {
+  margin: 1.35rem auto 0;
+  max-width: 38rem;
+  padding: 0.95rem 1.1rem;
+  border-radius: 8px;
+  border: 1px solid rgba(201, 166, 107, 0.35);
+  background: rgba(201, 166, 107, 0.06);
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: #c9c4bc;
+}
+.v4-tv-cta {
+  margin-top: 1.7rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.v4-tv-cta .v4-cta { margin-top: 0; }
+.v4-tv-contact {
+  margin: 1.05rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.45rem 0.75rem;
+  font-size: 0.92rem;
+  color: #c9c4bc;
+}
+.v4-tv-contact a {
+  color: #e8c97a;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(232, 201, 122, 0.45);
+}
+.v4-tv-contact a:hover { color: #f5e2a6; }
+
+html[data-theme="light"] .v4-tv { border-top-color: var(--l-border); }
+html[data-theme="light"] .v4-tv-kicker,
+html[data-theme="light"] .v4-tv-open,
+html[data-theme="light"] .v4-tv-price,
+html[data-theme="light"] .v4-tv-popular,
+html[data-theme="light"] .v4-tv-contact a { color: var(--l-gold); }
+html[data-theme="light"] .v4-tv h2,
+html[data-theme="light"] .v4-tv-tier h4 { color: var(--l-ink); }
+html[data-theme="light"] .v4-tv-lead,
+html[data-theme="light"] .v4-tv-tool p,
+html[data-theme="light"] .v4-tv-counter > p,
+html[data-theme="light"] .v4-tv-who,
+html[data-theme="light"] .v4-tv-spot,
+html[data-theme="light"] .v4-tv-contact { color: var(--l-ink-body); }
+html[data-theme="light"] .v4-tv-tool {
+  background: linear-gradient(165deg, rgba(61,120,198,0.2) 0%, rgba(38,160,125,0.1) 42%, rgba(245,242,236,0.98) 100%), var(--l-surface);
+}
+html[data-theme="light"] .v4-tv-tool h3 { color: #1e5a9e; }
+html[data-theme="light"] .v4-tv-badge { color: #1e5a9e; }
+html[data-theme="light"] .v4-tv-counter h3 { color: var(--l-gold); }
+html[data-theme="light"] .v4-tv-tier {
+  background: var(--l-surface);
+  border-color: var(--l-border);
+}
+html[data-theme="light"] .v4-tv-tier--popular {
+  background: rgba(138, 100, 32, 0.08);
+  border-color: rgba(138, 100, 32, 0.45);
+}
+html[data-theme="light"] .v4-tv-tier li { color: var(--l-ink-muted); }
+html[data-theme="light"] .v4-tv-spot {
+  background: rgba(201, 166, 107, 0.1);
+  border-color: var(--l-border);
+}
+
+@media (max-width: 860px) {
+  .v4-tv-prices { grid-template-columns: 1fr; }
+}
+@media (max-width: 720px) {
+  .v4-tv-cta .v4-cta { width: 100%; max-width: 22rem; }
+  .v4-tv-tool { padding: 1.35rem 1.1rem 1.25rem; }
+}

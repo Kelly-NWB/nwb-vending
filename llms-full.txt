@@ -15,6 +15,19 @@ Voicemails become drafted texts.
 Every open quote gets a follow-up.
 ### Inbox under control.
 Replies drafted. You approve.
+### Treasure Valley Tools & Counter Pages
+Local tools NWB Vending builds for Treasure Valley businesses and residents. Free directories for neighbors, and Counter Pages for the front desk.
+#### Treasure Valley Vet Finder
+A free local directory built by NWB Vending. Treasure Valley residents can find and compare veteran-owned businesses quickly.
+https://nwb-vet-finder.apps.grok.bot
+#### NWB Counter Pages for Local Businesses
+A glossy 4x6 QR counter card plus a custom mobile page at nwb-vending.com/go/your-business. It turns any front desk or checkout counter into instant Google reviews, bookings, calls, and directions, with zero software dashboards to learn.
+Built for dentists, vets, clinics, mechanics, restaurants, salons, offices, and independent pros.
+- Solo Pro: $49 setup + $99/yr. 1 Counter Page, 1 glossy 4x6 QR card + stand, up to 2 core info updates/yr for hours, phone, and links.
+- Single Location (Most Popular): $99 setup + $249/yr. 1 Counter Page, 2 glossy 4x6 QR cards + stands, up to 4 core info updates/yr, featured listing on the upcoming NWB Treasure Valley Spotlight.
+- Multi-Provider / Multi-Desk: $149 setup + $499/yr. Main page + up to 5 provider/desk pages, cards + stands for every counter, up to 12 core info updates/yr, featured Spotlight listing.
+The Treasure Valley Local Business Spotlight, a searchable local customer finder, is launching soon as our first local businesses come onboard.
+Contact: Let's Talk, nwbvending@gmail.com, (208) 740-1271.
 Free 30-minute look. It drafts, you approve. We keep it going.
 30 years leading tech support teams. Now building Grok Bots here in Kuna.
 

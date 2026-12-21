@@ -1,6 +1,6 @@
 # NWB Vending
 
-> NWB stands for New Way Business. "Vending" means vending solutions, not vending machines. NWB Vending builds Countertop QR Pages for local businesses across Boise, Kuna, and the Treasure Valley, Idaho. One scan for hours, bookings, calls, directions, and Google reviews.
+> NWB stands for New Way Business. "Vending" means vending solutions, not vending machines. NWB Vending builds NWB CounterCard for local businesses across Boise, Kuna, and the Treasure Valley, Idaho. One scan sends a happy customer straight to a 5-star Google review or the after-care they need: care instructions, next-step guides, hours, bookings, and calls.
 
 Phone: (208) 740-1271
 Email: nwbvending@gmail.com
@@ -11,11 +11,11 @@ Free intro: a free 30-minute look. You name the one thing eating your time, and 
 
 ## Services
 
-- [NWB Counter Pages](https://nwb-vending.com/): Countertop QR cards and mobile pages for local businesses
-- [Counter Pages pricing](https://nwb-vending.com/#pricing): Solo Pro, Single Location, and Multi-Provider plans
+- [NWB CounterCard](https://nwb-vending.com/): CounterCards that send happy customers to a Google review and the after-care they need
+- [CounterCard pricing](https://nwb-vending.com/#pricing): Solo Pro, Single Location, and Multi-Provider plans
 - [Treasure Valley Vet Finder](https://nwb-vet-finder.apps.grok.bot): Free local directory of veteran-owned Treasure Valley businesses
 - [Grok Bots for small business](https://nwb-vending.com/2nd-pages/grok-bots/): Custom automation. Your bot drafts the work. You approve it.
-- [How it works](https://nwb-vending.com/2nd-pages/how-it-works/): How NWB Counter Pages work for local businesses across Boise, Kuna, and the Treasure Valley. Glossy 4x6 QR counter cards, custom mobile pages, and zero software to learn.
+- [How it works](https://nwb-vending.com/2nd-pages/how-it-works/): How NWB CounterCard gets local businesses more 5-star Google reviews and clearer after-care across Boise, Kuna, and the Treasure Valley. Owners pick a plan and a look: Clean Navy Light, Obsidian Dark, or USA Red, White & Blue.
 - [How to Start](https://nwb-vending.com/2nd-pages/how-to-start/): How to start a project with NWB Vending
 - [Solve For X](https://nwb-vending.com/2nd-pages/solve-for-x/): Practical tools and fixes for small business operations
 

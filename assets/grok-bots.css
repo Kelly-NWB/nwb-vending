@@ -551,6 +551,77 @@ html[data-theme="light"] .v4-video { border-color: rgba(138, 100, 32, 0.35); box
   .v4-video-play { width: 70px; height: 70px; }
   .v4-watch-line { font-size: 1rem; }
 }
+
+/* Homepage CounterCard film sits right under the hero. The poster art already
+   carries the watch button, so the frame stays clear of a second play control. */
+.v4-main:has(> .v4-watch--counter) {
+  padding-top: clamp(1.85rem, 3.6vw, 2.55rem);
+}
+.v4-watch--counter {
+  margin-bottom: clamp(2.6rem, 5.2vw, 3.6rem);
+}
+.v4-watch--counter .v4-video {
+  margin-top: 1.2rem;
+}
+.v4-watch--counter .v4-video-poster {
+  cursor: pointer;
+}
+@media (max-width: 720px) {
+  .v4-watch--counter .v4-video {
+    max-width: min(320px, 100%);
+    aspect-ratio: 9 / 16;
+    border-radius: 20px;
+  }
+}
+
+/* Homepage nav adds Vet Finder. One row from 1024 up, full-width wrap below that. */
+@media (max-width: 1023px) {
+  .site-nav--home .site-nav-inner {
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .site-nav--home .site-nav-links {
+    flex: 1 1 100%;
+    justify-content: flex-start;
+    gap: 0.35rem 0.85rem;
+  }
+}
+/* Phones: "Meet Kelly" keeps the second row from leaving one link alone. */
+@media (max-width: 720px) {
+  .site-nav--home .nav-kaveman { display: none; }
+  .site-nav--home .site-nav-links { column-gap: 0.7rem; }
+}
+@media (min-width: 1024px) {
+  .site-nav--home .site-nav-inner {
+    max-width: 1240px;
+    gap: 0.6rem 1rem;
+    padding-left: 1.1rem;
+    padding-right: 1.1rem;
+  }
+  .site-nav--home .site-nav-links {
+    flex-wrap: nowrap;
+    justify-content: flex-end;
+    gap: 0.12rem 0.72rem;
+  }
+  .site-nav--home .site-nav-links a {
+    white-space: nowrap;
+    font-size: 0.6rem;
+    letter-spacing: 0.055em;
+  }
+}
+@media (min-width: 1280px) {
+  .site-nav--home .site-nav-inner {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+  .site-nav--home .site-nav-links {
+    gap: 0.15rem 0.92rem;
+  }
+  .site-nav--home .site-nav-links a {
+    font-size: 0.64rem;
+    letter-spacing: 0.07em;
+  }
+}
 .v4-watch-note { margin-top: 1rem; font-size: 0.9rem; color: #c9c4bc; }
 
 /* Option A: demo #2 wall tour near the top of Built with Grok, plus one text link on the home page (Dec 8, 2026) */
@@ -593,72 +664,12 @@ html[data-theme="light"] .v4-watch-tour a:hover, html[data-theme="light"] .v4-wa
   line-height: 1.55;
   color: #c9c4bc;
 }
-.v4-tv-tool {
-  display: block;
-  position: relative;
-  margin: 1.85rem auto 0;
-  max-width: 42rem;
-  padding: 1.55rem 1.4rem 1.45rem;
-  text-decoration: none;
-  text-align: center;
-  border-radius: 8px;
-  background: var(--gb-down), var(--gb-base);
-}
-.v4-tv-tool::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: 8px;
-  padding: 1px;
-  pointer-events: none;
-  background: var(--gb-frame);
-  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-  -webkit-mask-composite: xor;
-  mask-composite: exclude;
-}
-.v4-tv-tool:hover,
-.v4-tv-tool:focus-visible {
-  transform: translateY(-2px);
-}
-.v4-tv-tool:focus-visible {
-  outline: 3px solid #6ec0ff;
-  outline-offset: 3px;
-}
-.v4-tv-badge {
-  display: inline-block;
-  margin: 0 0 0.55rem;
-  font-size: 0.62rem;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: #8ec5ff;
-}
-.v4-tv-tool h3,
-.v4-tv-counter h3 {
-  margin: 0 0 0.55rem;
-  font-family: "Cormorant Garamond", serif;
-  font-size: clamp(1.55rem, 3.4vw, 1.95rem);
-  line-height: 1.15;
-  color: #8ec5ff;
-}
-.v4-tv-tool p,
 .v4-tv-counter > p {
   margin: 0 auto;
   max-width: 36rem;
   font-size: 0.98rem;
   line-height: 1.6;
   color: #c9c4bc;
-}
-.v4-tv-open {
-  display: inline-block;
-  margin-top: 1.05rem;
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: #e8c97a;
-  border-bottom: 1px solid rgba(232, 201, 122, 0.55);
-  padding-bottom: 0.12rem;
 }
 .v4-tv-counter {
   margin: 2.15rem auto 0;
@@ -773,7 +784,6 @@ html[data-theme="light"] .v4-watch-tour a:hover, html[data-theme="light"] .v4-wa
 
 html[data-theme="light"] .v4-tv { border-top-color: var(--l-border); }
 html[data-theme="light"] .v4-tv-kicker,
-html[data-theme="light"] .v4-tv-open,
 html[data-theme="light"] .v4-tv-price,
 html[data-theme="light"] .v4-tv-popular,
 html[data-theme="light"] .v4-tv-contact a { color: var(--l-gold); }
@@ -781,18 +791,10 @@ html[data-theme="light"] .v4-tv h2,
 html[data-theme="light"] .v4-tv-tier h3,
 html[data-theme="light"] .v4-tv-tier h4 { color: var(--l-ink); }
 html[data-theme="light"] .v4-tv-lead,
-html[data-theme="light"] .v4-tv-tool p,
 html[data-theme="light"] .v4-tv-counter > p,
 html[data-theme="light"] .v4-tv-who,
 html[data-theme="light"] .v4-tv-spot,
 html[data-theme="light"] .v4-tv-contact { color: var(--l-ink-body); }
-html[data-theme="light"] .v4-tv-tool {
-  background: linear-gradient(165deg, rgba(61,120,198,0.2) 0%, rgba(38,160,125,0.1) 42%, rgba(245,242,236,0.98) 100%), var(--l-surface);
-}
-html[data-theme="light"] .v4-tv-tool h2,
-html[data-theme="light"] .v4-tv-tool h3,
-html[data-theme="light"] .v4-community-compact .v4-tv-tool h2 { color: #1e5a9e; }
-html[data-theme="light"] .v4-tv-badge { color: #1e5a9e; }
 html[data-theme="light"] .v4-tv-counter h3 { color: var(--l-gold); }
 html[data-theme="light"] .v4-tv-tier {
   background: var(--l-surface);
@@ -813,7 +815,6 @@ html[data-theme="light"] .v4-tv-spot {
 }
 @media (max-width: 720px) {
   .v4-tv-cta .v4-cta { width: 100%; max-width: 22rem; }
-  .v4-tv-tool { padding: 1.35rem 1.1rem 1.25rem; }
 }
 
 /* Home page: Counter Pages front door (Dec 21, 2026) */
@@ -875,7 +876,6 @@ html[data-theme="light"] .v4-tv-spot {
   outline-offset: 3px;
 }
 
-.v4-community,
 .v4-more {
   margin: clamp(2.6rem, 5vw, 3.4rem) auto 0;
   padding-top: clamp(2.2rem, 4.5vw, 2.9rem);
@@ -883,32 +883,12 @@ html[data-theme="light"] .v4-tv-spot {
   text-align: center;
   scroll-margin-top: 1.25rem;
 }
-.v4-community h2,
 .v4-more h2 {
   margin: 0;
   font-family: "Cormorant Garamond", serif;
   font-size: clamp(2rem, 4.2vw, 2.8rem);
   line-height: 1.12;
   color: #f5f0e8;
-}
-.v4-community-compact {
-  padding-top: clamp(1.6rem, 3.4vw, 2.2rem);
-}
-.v4-community-compact .v4-tv-tool {
-  margin-top: 0;
-  padding: 1.2rem 1.2rem 1.15rem;
-}
-.v4-community-compact .v4-tv-tool h2 {
-  margin: 0 0 0.45rem;
-  font-size: clamp(1.45rem, 3.2vw, 1.85rem);
-  color: #8ec5ff;
-}
-.v4-tv-tool h2 {
-  margin: 0 0 0.55rem;
-  font-family: "Cormorant Garamond", serif;
-  font-size: clamp(1.55rem, 3.4vw, 1.95rem);
-  line-height: 1.15;
-  color: #8ec5ff;
 }
 .v4-more-lead {
   margin: 0.85rem auto 0;
@@ -955,9 +935,7 @@ html[data-theme="light"] .v4-examples-row a {
 }
 html[data-theme="light"] .v4-examples-row a:hover,
 html[data-theme="light"] .v4-examples-row a:focus-visible { color: var(--l-gold); }
-html[data-theme="light"] .v4-community,
 html[data-theme="light"] .v4-more { border-top-color: var(--l-border); }
-html[data-theme="light"] .v4-community h2,
 html[data-theme="light"] .v4-more h2,
 html[data-theme="light"] .v4-more .v4-watch h3 { color: var(--l-ink); }
 

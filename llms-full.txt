@@ -9,6 +9,8 @@ Source: https://nwb-vending.com/
 ### NWB CounterCard for Local Businesses
 One scan sends a happy customer straight to a 5-star Google review, or to the after-care they need next: care instructions, next-step guides, hours, bookings, and calls.
 Serving Boise, Kuna, and the Treasure Valley.
+### See a CounterCard in 60 seconds.
+One scan at the counter. A Google review, or the after-care they need next.
 ### 5-star reviews while the visit is fresh.
 Happy customers scan at the counter and leave a Google review before they reach the parking lot. You get the stars without the chase.
 ### After-care they actually open.
@@ -23,9 +25,6 @@ Want a custom-shaped countertop QR card built around your trade? Custom designs 
 Live examples: Clean Navy Light (Sample) at /go/demo-light, Obsidian Dark (Sample) at /go/demo-dark, USA Red, White & Blue (Sample) at /go/usa-demo.
 The Treasure Valley Local Business Spotlight, a searchable local customer finder, is launching soon as our first local businesses come onboard.
 Contact: Let's Talk, nwbvending@gmail.com, (208) 740-1271.
-#### Treasure Valley Vet Finder
-Free directory of veteran-owned businesses across the Treasure Valley.
-https://nwb-vet-finder.apps.grok.bot
 30 years fixing tech for teams. Now building practical tools for local businesses across Boise, Kuna, and the Treasure Valley.
 
 ## Grok Bots

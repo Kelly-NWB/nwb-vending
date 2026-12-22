@@ -765,6 +765,13 @@ html[data-theme="light"] .v4-watch-tour a:hover, html[data-theme="light"] .v4-wa
   align-items: center;
 }
 .v4-tv-cta .v4-cta { margin-top: 0; }
+.v4-tv-cta .v4-link {
+  margin-top: 1.15rem;
+  color: #c9c4bc;
+  border-bottom-color: rgba(201,166,107,0.45);
+}
+.v4-tv-counter > .v4-examples:first-child { margin-top: 0; }
+.v4-tv-counter:not(:has(.v4-tv-prices)) { margin-top: 0; }
 .v4-tv-contact {
   margin: 1.05rem 0 0;
   display: flex;
@@ -786,7 +793,8 @@ html[data-theme="light"] .v4-tv { border-top-color: var(--l-border); }
 html[data-theme="light"] .v4-tv-kicker,
 html[data-theme="light"] .v4-tv-price,
 html[data-theme="light"] .v4-tv-popular,
-html[data-theme="light"] .v4-tv-contact a { color: var(--l-gold); }
+html[data-theme="light"] .v4-tv-contact a,
+html[data-theme="light"] .v4-tv-cta .v4-link { color: var(--l-gold); }
 html[data-theme="light"] .v4-tv h2,
 html[data-theme="light"] .v4-tv-tier h3,
 html[data-theme="light"] .v4-tv-tier h4 { color: var(--l-ink); }

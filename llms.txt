@@ -1,21 +1,19 @@
 # NWB Vending
 
-> NWB stands for New Way Business. "Vending" means vending solutions, not vending machines. NWB Vending builds NWB CounterCard for local businesses across Boise, Kuna, and the Treasure Valley, Idaho. One scan sends a happy customer straight to a 5-star Google review or the after-care they need: care instructions, next-step guides, hours, bookings, and calls.
+> NWB stands for New Way Business. "Vending" means vending solutions, not vending machines. NWB Vending sets up Grok Bots for small businesses in Kuna and the Treasure Valley, Idaho. Your bot drafts the work. You approve it.
 
 Phone: (208) 740-1271
 Email: nwbvending@gmail.com
 X: https://x.com/NWBVending
-Serving Boise, Kuna, and the Treasure Valley, Idaho.
+Based in Kuna, Idaho, serving the Treasure Valley.
 
 Free intro: a free 30-minute look. You name the one thing eating your time, and NWB says what it would use to fix it. Ask on the Let's Talk page.
 
 ## Services
 
-- [NWB CounterCard](https://nwb-vending.com/): CounterCards that send happy customers to a Google review and the after-care they need
-- [CounterCard pricing](https://nwb-vending.com/#pricing): Solo Pro, Single Location, and Multi-Provider plans
+- [Grok Bots for small business](https://nwb-vending.com/): What NWB Vending builds and how it works
+- [How it works](https://nwb-vending.com/2nd-pages/how-it-works/): How NWB Vending builds and runs Grok Bots for small businesses
 - [Treasure Valley Vet Finder](https://nwb-vet-finder.apps.grok.bot): Free local directory of veteran-owned Treasure Valley businesses
-- [Grok Bots for small business](https://nwb-vending.com/2nd-pages/grok-bots/): Custom automation. Your bot drafts the work. You approve it.
-- [How it works](https://nwb-vending.com/2nd-pages/how-it-works/): How NWB CounterCard gets local businesses more 5-star Google reviews and clearer after-care across Boise, Kuna, and the Treasure Valley. Owners pick a plan and a look: Clean Navy Light, Obsidian Dark, or USA Red, White & Blue.
 - [How to Start](https://nwb-vending.com/2nd-pages/how-to-start/): How to start a project with NWB Vending
 - [Solve For X](https://nwb-vending.com/2nd-pages/solve-for-x/): Practical tools and fixes for small business operations
 

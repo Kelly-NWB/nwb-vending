@@ -54,7 +54,7 @@
 </head>
 <body>
   <header class="v4-hero">
-    <nav class="site-nav" aria-label="Main">
+    <nav class="site-nav site-nav--home" aria-label="Main">
       <div class="site-nav-inner">
         <a class="site-brand" href="index.html">
           <img src="assets/nwb-logo-mark.png" alt="" width="63" height="52">
@@ -68,8 +68,9 @@
         <a href="#pricing">Pricing</a>
         <a href="2nd-pages/grok-bots/index.html">Grok Bots</a>
         <a href="2nd-pages/how-it-works/index.html">How it works</a>
-        <a href="2nd-pages/bio/index.html">Meet Kaveman Kelly</a>
+        <a href="2nd-pages/bio/index.html">Meet <span class="nav-kaveman">Kaveman </span>Kelly</a>
         <a href="2nd-pages/built-with-grok/index.html">Built with Grok</a>
+        <a href="https://nwb-vet-finder.apps.grok.bot" target="_blank" rel="noopener">Vet Finder</a>
         <a href="2nd-pages/lets-talk/index.html">Let's Talk</a>
         </div>
       </div>
@@ -87,7 +88,24 @@
   </header>
 
   <main class="v4-main">
-    <!-- Incoming 60-second CounterCards video from NWB Studio will drop here, right under the hero, once the 16:9 and 9:16 files are ready. Keep the click-to-play player IDs, posters, and the responsive poster script when that swap happens. -->
+    <section class="v4-watch v4-watch--counter" id="countercard-video" aria-labelledby="countercard-video-title">
+      <h2 id="countercard-video-title">See a CounterCard in 60 seconds.</h2>
+      <p class="v4-watch-line">One scan at the counter. A Google review, or the after-care they need next.</p>
+      <div class="v4-video">
+        <video id="nwb-countercard-video" controls playsinline preload="none" poster="assets/video/nwb-counter-poster-16x9.webp" aria-label="NWB CounterCard video, 60 seconds">
+          <source data-src="assets/video/nwb-countercard-60s-9x16.mp4" type="video/mp4" media="(max-width: 720px)">
+          <source data-src="assets/video/nwb-countercard-60s-16x9.mp4" type="video/mp4">
+        </video>
+        <button type="button" class="v4-video-poster" aria-label="Play the NWB CounterCard video">
+          <picture>
+            <source srcset="assets/video/nwb-counter-poster-9x16.webp" type="image/webp" media="(max-width: 720px)">
+            <source srcset="assets/video/nwb-counter-poster-16x9.webp" type="image/webp">
+            <img src="assets/video/nwb-counter-poster-16x9.webp" alt="NWB CounterCard overview with a barber chair, a Valley Craft Barbershop QR card, and the customer page on a phone" width="1920" height="1080">
+          </picture>
+        </button>
+      </div>
+      <noscript><p class="v4-watch-note"><a href="assets/video/nwb-countercard-60s-16x9.mp4">Open the video file (16x9)</a> | <a href="assets/video/nwb-countercard-60s-9x16.mp4">Open the vertical cut (phones)</a></p></noscript>
+    </section>
 
     <section class="v4-three" aria-label="Why a CounterCard pays off">
       <article><h2>5-star reviews while the visit is fresh.</h2><p>Happy customers scan at the counter and leave a Google review before they reach the parking lot. You get the stars without the chase.</p></article>
@@ -159,15 +177,6 @@
       </div>
     </section>
 
-    <section class="v4-community v4-community-compact" id="treasure-valley" aria-labelledby="v4-community-title">
-      <a class="v4-tv-tool" href="https://nwb-vet-finder.apps.grok.bot" target="_blank" rel="noopener noreferrer">
-        <span class="v4-tv-badge">Free local tool</span>
-        <h2 id="v4-community-title">Treasure Valley Vet Finder</h2>
-        <p>Free directory of veteran-owned businesses across the Treasure Valley.</p>
-        <span class="v4-tv-open">Open Vet Finder</span>
-      </a>
-    </section>
-
     <section class="v4-close">
       <img src="assets/kcround.png" alt="Kelly" width="108" height="108">
       <p>30 years fixing tech for teams. Now building practical tools for local businesses across Boise, Kuna, and the Treasure Valley.</p>
@@ -177,9 +186,54 @@
 
     <footer class="gb-footer">
       <span class="site-footer-legal">NWB Vending, LLC</span>
-      <a href="https://NWB-Vending.com">NWB-Vending.com</a> | Idahome | <a href="#pricing">CounterCards</a> | <a href="2nd-pages/grok-bots/index.html">Grok Bots</a> | <a href="#treasure-valley">Vet Finder</a> | <a href="2nd-pages/memory-wall/index.html">Memory Wall</a> | <a href="2nd-pages/built-with-grok/index.html">Built with Grok</a> | <a href="2nd-pages/solve-for-x/index.html">Solve For X</a> | <a href="https://x.com/NWBVending" target="_blank" rel="noopener noreferrer">@NWBVending</a> | <a href="2nd-pages/lets-talk/index.html">Message Anytime</a> | <a class="gb-phone" href="tel:+12087401271">(208) 740-1271</a>
+      <a href="https://NWB-Vending.com">NWB-Vending.com</a> | Idahome | <a href="#pricing">CounterCards</a> | <a href="2nd-pages/grok-bots/index.html">Grok Bots</a> | <a href="https://nwb-vet-finder.apps.grok.bot" target="_blank" rel="noopener">Vet Finder</a> | <a href="2nd-pages/memory-wall/index.html">Memory Wall</a> | <a href="2nd-pages/built-with-grok/index.html">Built with Grok</a> | <a href="2nd-pages/solve-for-x/index.html">Solve For X</a> | <a href="https://x.com/NWBVending" target="_blank" rel="noopener noreferrer">@NWBVending</a> | <a href="2nd-pages/lets-talk/index.html">Message Anytime</a> | <a class="gb-phone" href="tel:+12087401271">(208) 740-1271</a>
       <span class="gb-disclaimer">Serving Boise, Kuna, and the Treasure Valley, Idaho. NWB Vending is an independent company, not affiliated with or endorsed by xAI or X.</span>
     </footer>
   </main>
+  <script>
+  (function () {
+    // Click-to-play poster: no video download until someone presses play.
+    // While the poster is showing, a resize can swap the 16x9 and 9x16 cuts with no download.
+    var phone = window.matchMedia("(max-width: 720px)");
+    var video = document.getElementById("nwb-countercard-video");
+    var frame = document.querySelector(".v4-watch--counter .v4-video");
+    var poster = document.querySelector(".v4-watch--counter .v4-video-poster");
+    if (!video || !frame) return;
+    var posterWide = "assets/video/nwb-counter-poster-16x9.webp";
+    var posterTall = "assets/video/nwb-counter-poster-9x16.webp";
+    function showPoster() { frame.classList.remove("is-playing"); }
+    function matchCut() {
+      var wantVertical = phone.matches;
+      var current = "";
+      var sources = Array.prototype.filter.call(video.children, function (el) { return el.tagName === "SOURCE"; });
+      Array.prototype.forEach.call(sources, function (src) {
+        var dataSrc = src.getAttribute("data-src") || "";
+        var isVertical = dataSrc.indexOf("9x16") !== -1;
+        if (wantVertical === isVertical) {
+          if (src.getAttribute("src") !== dataSrc) src.setAttribute("src", dataSrc);
+        } else if (src.hasAttribute("src")) {
+          src.removeAttribute("src");
+        }
+        if (src.hasAttribute("src")) current = src.getAttribute("src");
+      });
+      frame.classList.toggle("is-vertical", wantVertical);
+      video.setAttribute("poster", wantVertical ? posterTall : posterWide);
+      return current;
+    }
+    function playingNow() { return !video.paused && !video.ended; }
+    matchCut();
+    if (phone.addEventListener) phone.addEventListener("change", function () {
+      if (playingNow() || video.currentTime > 0) return;
+      matchCut();
+    });
+    if (poster) poster.addEventListener("click", function () {
+      matchCut();
+      frame.classList.add("is-playing");
+      video.load();
+      var p = video.play();
+      if (p && p.catch) p.catch(showPoster);
+    });
+  })();
+  </script>
 </body>
 </html>

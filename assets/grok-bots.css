@@ -416,12 +416,40 @@ html[data-theme="light"] .v4-hero .site-nav-links a[aria-current="page"] { color
 }
 .v4-close .v4-cta { margin-top: 1.7rem; }
 .v4-close .v4-link { margin-top: 1.2rem; color: #c9c4bc; border-bottom-color: rgba(201,166,107,0.45); }
+
+/* Secondary diagnostic CTA: gold outline, quieter than the primary button */
+.diag-cta {
+  display: inline-block;
+  margin-top: 1.05rem;
+  max-width: 28rem;
+  padding: 0.7rem 1.15rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  line-height: 1.45;
+  text-align: center;
+  text-decoration: none;
+  color: #e8c97a;
+  border: 1px solid rgba(232, 201, 122, 0.5);
+  border-radius: 8px;
+  background: rgba(201, 166, 107, 0.08);
+}
+.diag-cta:hover,
+.diag-cta:focus-visible {
+  color: #f5e2a6;
+  border-color: rgba(232, 201, 122, 0.85);
+  background: rgba(201, 166, 107, 0.14);
+}
+.v4-hero .diag-cta { margin-top: 1.15rem; }
+.v4-close .diag-cta { margin-top: 1.05rem; }
+.gb-cta .diag-cta { margin-top: 1.15rem; }
 .v4-main .gb-footer { margin-top: 2.4rem; padding-bottom: 4.6rem; }
 .gb-phone { white-space: nowrap; }
 
 @media (max-width: 720px) {
   .v4-inner { padding: 1.55rem 1.25rem 2.35rem; }
   .v4-cta { width: 100%; max-width: 22rem; text-align: center; padding: 1.05rem 1rem; }
+  .diag-cta { width: 100%; max-width: 22rem; }
   .v4-dot { display: none; }
   .v4-meta { flex-direction: column; gap: 0.7rem; }
   .v4-three { grid-template-columns: 1fr; gap: 1.55rem; }
@@ -436,6 +464,26 @@ html[data-theme="light"] .v4-process,
 html[data-theme="light"] .v4-close p,
 html[data-theme="light"] .v4-close .v4-link { color: var(--l-ink-body); }
 html[data-theme="light"] .v4-process { border-top-color: var(--l-border); }
+html[data-theme="light"] .v4-hero .diag-cta {
+  color: #e8c97a;
+  border-color: rgba(232, 201, 122, 0.55);
+  background: rgba(8, 8, 10, 0.28);
+}
+html[data-theme="light"] .v4-close .diag-cta {
+  color: var(--l-gold);
+  border-color: var(--l-border);
+  background: rgba(138, 100, 32, 0.08);
+}
+html[data-theme="light"] .v4-close .diag-cta:hover,
+html[data-theme="light"] .v4-close .diag-cta:focus-visible {
+  color: var(--l-gold-hover);
+  border-color: rgba(120, 90, 48, 0.5);
+}
+html[data-theme="light"] .gb-cta .diag-cta {
+  color: #e8c97a;
+  border-color: rgba(232, 201, 122, 0.55);
+  background: rgba(8, 8, 10, 0.35);
+}
 
 /* Nav: keep all six links on one row on desktop (added Dec 7, 2026) */
 @media (min-width: 1041px) {

@@ -649,8 +649,8 @@ html[data-theme="light"] .v4-video { border-color: rgba(138, 100, 32, 0.35); box
   }
 }
 
-/* Homepage nav adds Vet Finder. One row from 1024 up, full-width wrap below that. */
-@media (max-width: 1023px) {
+/* Homepage nav adds Vet Finder and Morning Dash. One row from 1088 up, full-width wrap below that. */
+@media (max-width: 1087px) {
   .site-nav--home .site-nav-inner {
     flex-wrap: wrap;
     align-items: center;
@@ -666,7 +666,7 @@ html[data-theme="light"] .v4-video { border-color: rgba(138, 100, 32, 0.35); box
   .site-nav--home .nav-kaveman { display: none; }
   .site-nav--home .site-nav-links { column-gap: 0.7rem; }
 }
-@media (min-width: 1024px) {
+@media (min-width: 1088px) {
   .site-nav--home .site-nav-inner {
     max-width: 1240px;
     gap: 0.6rem 1rem;
